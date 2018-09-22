@@ -8,3 +8,4 @@
 * Check Pandas structures - join param space, groupings
 * Numbify
 * Profile and optimise 
+* Consider dep. injection e.g. different graphs, transport etc.
