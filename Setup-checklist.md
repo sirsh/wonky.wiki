@@ -5,6 +5,6 @@
 * Write some tests
 * Viz
 * Data code
-* Check Pandas structures
+* Check Pandas structures - join param space, groupings
 * Numbify
 * Profile and optimise 
