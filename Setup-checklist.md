@@ -9,3 +9,4 @@
 * Numbify
 * Profile and optimise 
 * Consider dep. injection e.g. different graphs, transport etc.
+* Support run from terminal using exp config files
