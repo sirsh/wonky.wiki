@@ -6,5 +6,5 @@ Most of the material is discussed and described directly in the source, inducing
 
 You may need to install some packages 
 
-'pip install numba docopt
-'
+    pip install numba docopt
+
